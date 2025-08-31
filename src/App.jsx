@@ -1,8 +1,16 @@
 // import React from 'react'; <React.Fragment> ... </React.Fragment>
 import './App.css';
+
+import LeftPanel from './layouts/LeftPanel/LeftPanel';
+import BodyPanel from './layouts/BodyPanel/BodyPanel';
+
+import Header from './components/Header/Header';
 import Button from './components/Button/Button';
 import CardButton from './components/CardButton/CardButton';
+import JournalAddButton from './components/JournalAddButton/JournalAddButton';
+import JournalList from './components/JournalList/JournalList';
 import JournalItem from './components/JournalItem/JournalItem';
+
 
 function App() {
 	// return React.createElement('div', {}, 'Project')
@@ -21,32 +29,44 @@ function App() {
 	];
 
 	return (
-		<>
-			<h1>Progect Title</h1>
+		<div className='app'>
+			<LeftPanel>
+				<Header/>
 
-			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex excepturi consectetur aliquam officiis, odit placeat eius iste similique sed reprehenderit, illum numquam veniam suscipit deleniti libero cumque quos aliquid autem?</p>
+				<JournalAddButton />
+
+				<JournalList>
+					<CardButton>
+						<JournalItem
+							title={data[0].title}
+							date={data[0].date}
+							text={data[0].text}
+						/>
+					</CardButton>
+
+					<CardButton>
+						<JournalItem
+							title={data[1].title}
+							date={data[1].date}
+							text={data[1].text}
+						/>
+					</CardButton>
+
+				</JournalList>
+			</LeftPanel>
+
+			<BodyPanel>
+				Body
+
+			</BodyPanel>
 
 			<Button/>
 
-			<CardButton></CardButton>
-
 			<CardButton>
-				<JournalItem
-				title={data[0].title}
-				date={data[0].date}
-				text={data[0].text}
-			/>
 			</CardButton>
 
-			<CardButton>
-				<JournalItem
-				title={data[1].title}
-				date={data[1].date}
-				text={data[1].text}
-			/>
-			</CardButton>
 
-		</>
+		</div>
 	);
 }
 

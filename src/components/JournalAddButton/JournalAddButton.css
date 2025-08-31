@@ -1,0 +1,18 @@
+.journal-add-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px;
+
+    font-weight: 600;
+    text-align: center;
+}
+
+.journal-add-button__icon {
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+}

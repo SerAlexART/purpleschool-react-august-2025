@@ -1,17 +1,17 @@
 import './JournalItem.css';
 
 function JournalItem({title, date, text}) {
-    // function JournalItem(props) {
+	// function JournalItem(props) {
 
-    // const title = 'Подготовка к обновлению курсов';
+	// const title = 'Подготовка к обновлению курсов';
 	// const date = new Date();
 	// const text = 'Горные походы открывают удивительные природные ландшафты.';
 
-    const formatedDate = new Intl.DateTimeFormat('ru-RU').format(date)
+	const formatedDate = new Intl.DateTimeFormat('ru-RU').format(date);
 
 	return (
 		<>
-		{/* <div className="journal-item"> */}
+			{/* <div className="journal-item"> */}
 			<h3 className='journal-item__hedaer'>
 				{title}
 			</h3>
