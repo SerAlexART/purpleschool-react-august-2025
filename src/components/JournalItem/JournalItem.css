@@ -1,0 +1,40 @@
+.journal-item {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+
+	width: 100%;
+	/* max-width: 362px; */
+	padding: 20px;
+
+	background-color: rgba(255, 255, 255, 0.03);
+	border-radius: 3px;
+
+	color: #ffffff;
+}
+
+.journal-item__hedaer {
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 156%;
+	font-style: normal;
+}
+
+.journal-item__body {
+	display: flex;
+	gap: 10px;
+
+	font-size: 16px;
+	font-weight: 400;
+	font-style: normal;
+
+	color: rgba(255, 255, 255, 0.4);
+}
+
+.journal-item__date {
+}
+
+.journal-item__text {
+	color: rgba(255, 255, 255, 0.6);
+	overflow: hidden;
+}
