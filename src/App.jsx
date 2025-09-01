@@ -10,7 +10,7 @@ import CardButton from './components/CardButton/CardButton';
 import JournalAddButton from './components/JournalAddButton/JournalAddButton';
 import JournalList from './components/JournalList/JournalList';
 import JournalItem from './components/JournalItem/JournalItem';
-
+import JournalForm from './components/JournalForm/JournalForm';
 
 function App() {
 	// return React.createElement('div', {}, 'Project')
@@ -56,7 +56,7 @@ function App() {
 			</LeftPanel>
 
 			<BodyPanel>
-				Body
+				<JournalForm/>
 
 			</BodyPanel>
 
@@ -64,8 +64,6 @@ function App() {
 
 			<CardButton>
 			</CardButton>
-
-
 		</div>
 	);
 }

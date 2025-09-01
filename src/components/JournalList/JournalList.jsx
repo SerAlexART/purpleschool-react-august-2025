@@ -3,7 +3,7 @@ import './JournalList.css';
 function JournalList({children}) {
 
 	return (
-		<div className="journal-list">
+		<div className='journal-list'>
 			{children}
 		</div>
 	);

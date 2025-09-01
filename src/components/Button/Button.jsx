@@ -1,30 +1,15 @@
+// Stateful компоненты обладают внутренним состоянием и часто включают бизнес-логику.
+
+// Stateless (сейчас кнопка такая, не dumb компонент) компоненты не имеют внутреннего состояния и полностью контролируются извне, выполняя простые UI функции.
+
 import './Button.css';
-import { useState} from 'react';
 
-function Button() {
-	// document.querySelector('.button').addEventListener('click', () => {...})
-
-	// Hook useState
-	const [text, setText] = useState('Сохранить');
-	console.log('1');
-
-	const clicked = () => {
-		// setText(text => text + '!');
-		setText('Закрыть');
-	};
-
+function Button({text, onClick}) {
 	return (
-		<button onClick={clicked} className="button accent" >
+		<button className='button accent' onClick={onClick} >
 			{text}
 		</button>
 	);
 }
 
 export default Button;
-
-// export default function Button() {
-
-// 	return (
-// 		<button>Сохранить</button>
-// 	);
-// }

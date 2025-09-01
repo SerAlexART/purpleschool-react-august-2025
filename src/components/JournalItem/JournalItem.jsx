@@ -11,15 +11,15 @@ function JournalItem({title, date, text}) {
 
 	return (
 		<>
-			{/* <div className="journal-item"> */}
+			{/* <div className='journal-item'> */}
 			<h3 className='journal-item__hedaer'>
 				{title}
 			</h3>
-			<div className="journal-item__body">
-				<div className="journal-item__date">
+			<div className='journal-item__body'>
+				<div className='journal-item__date'>
 					{formatedDate}
 				</div>
-				<div className="journal-item__text">
+				<div className='journal-item__text'>
 					{text}
 				</div>
 			</div>
